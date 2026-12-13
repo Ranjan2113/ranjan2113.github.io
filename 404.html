@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Ranjan Jamnis</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    body { min-height: 100svh; display: flex; flex-direction: column; padding: 4vh 6vw;
+      background: radial-gradient(ellipse at 75% 45%, #35211e, transparent 56%), #101012; }
+    header a { border: none; padding: 0; }
+    main { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 6vw; padding-block: 6vh; }
+    h1 { font-size: clamp(50px, 7vw, 120px); }
+    em { color: var(--ember); }
+    p { max-width: 34ch; margin: 24px 0; }
+    nav { flex-wrap: wrap; gap: 12px; }
+    nav a:first-child { color: var(--ink); background: var(--ivory); padding: .8em 1.4em; border-radius: 30px; }
+    nav a:first-child:hover { background: var(--ember); color: var(--ink); }
+    nav a + a { margin-inline: 10px; }
+    svg { width: 44vw; overflow: visible; }
+    @media (max-width: 760px) {
+      main { flex-direction: column-reverse; justify-content: center; align-items: start; gap: 6vh; }
+      svg { width: min(75vw, 55vh); }
+      nav a { font-size: 14px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      path { stroke-dasharray: 1; animation: ink .85s ease-out backwards; }
+      path:nth-child(2) { animation-delay: .25s; }
+      path:last-child { animation-delay: .5s; }
+      @keyframes ink { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    }
+  </style>
+</head>
+<body>
+  <header><a href="/"><strong>Ranjan Jamnis<span>.</span></strong></a></header>
+  <main>
+    <div>
+      <h1>Page not<br><em>found.</em></h1>
+      <p>Error 404. This page may have moved or the link may be out of date.</p>
+      <nav aria-label="Return to portfolio">
+        <a href="/">Back home ↑</a>
+        <a href="/explore.html#projects">View projects ↗</a>
+      </nav>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 540 250" fill="none" stroke="#f3efe7" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M112 26L18 157H162M132 88L110 223"/>
+      <path pathLength="1" stroke="#ff6940" d="M298 28C209 10 156 232 247 222C336 214 378 26 298 28Z"/>
+      <path pathLength="1" d="M472 26L378 157H522M492 88L470 223"/>
+    </svg>
+  </main>
+</body>
+</html>

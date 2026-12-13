@@ -1,0 +1,11 @@
+.env*
+*.env
+*.key
+*.pem
+*.p12
+*credential*
+*secret*
+*[Rr]esume*
+*[Rr]ésumé*
+*.pdf
+!certificates/*.pdf
